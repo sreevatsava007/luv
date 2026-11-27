@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2a0a1f" />
+  <title>Gayatri ❤ Sree Vatsava — Our Love Story</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Caveat:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-sky="night">
+
+  <!-- ===== Background layers ===== -->
+  <div class="sky sky-night"></div>
+  <div class="sky sky-dusk"></div>
+  <div class="sky sky-sunset"><div class="sun"></div><div class="horizon"></div></div>
+  <div class="sky sky-rose"></div>
+  <div id="stars" class="stars"></div>
+  <canvas id="fx"></canvas>
+
+  <!-- ===== Music ===== -->
+  <audio id="bgm" src="assets/music/dheema.mp3" loop preload="auto"></audio>
+  <button id="musicBtn" class="music-btn" aria-label="Music on/off" title="Music">
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- ===== 1. The envelope gate ===== -->
+  <section id="gate" class="screen show">
+    <p class="gate-kicker">a little something, made with all my love</p>
+    <h1 class="gate-title">For my Gayatri</h1>
+    <button id="openBtn" class="envelope" aria-label="Open the letter">
+      <span class="env-back"></span>
+      <span class="env-letter"><span>Our Story</span></span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="seal">❤</span>
+    </button>
+    <p class="gate-hint">Tap the seal to open <span class="dot">•</span> 🎧 sound on</p>
+  </section>
+
+  <!-- ===== 2. The animated love story ===== -->
+  <section id="story" class="screen">
+
+    <!-- Scene 1 : intro -->
+    <div class="scene" data-sky="night" data-dur="7000">
+      <div class="center">
+        <p class="serif-lg a fade-up" style="--d:.6s">Every love story is beautiful,</p>
+        <p class="script-xl a fade-up glow" style="--d:2.6s">but ours is my favourite.</p>
+        <span class="sparkle a pop" style="--d:4s">✦</span>
+      </div>
+    </div>
+
+    <!-- Scene 2 : the college -->
+    <div class="scene" data-sky="night" data-dur="9000">
+      <div class="center">
+        <p class="serif-md italic a fade-up" style="--d:.3s">Once upon a time, at</p>
+        <svg class="college" viewBox="0 0 400 225" aria-hidden="true">
+          <g class="lines" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" style="--d:.5s" d="M8 205 H392" />
+            <path class="draw" pathLength="1" style="--d:.8s" d="M36 205 V122 H140 M260 122 H364 V205" />
+            <path class="draw" pathLength="1" style="--d:1.1s" d="M140 205 V96 H260 V205" />
+            <path class="draw" pathLength="1" style="--d:1.4s" d="M130 96 L200 58 L270 96 Z" />
+            <path class="draw" pathLength="1" style="--d:1.7s" d="M182 66 V26 H218 V66 M177 26 L200 8 L223 26" />
+            <circle class="draw" pathLength="1" style="--d:1.9s" cx="200" cy="43" r="9" />
+            <path class="draw" pathLength="1" style="--d:2.1s" d="M200 43 V37 M200 43 L205 46" />
+            <path class="draw" pathLength="1" style="--d:2.1s" d="M156 102 V188 M174 102 V188 M226 102 V188 M244 102 V188" />
+            <path class="draw" pathLength="1" style="--d:2.4s" d="M188 205 V172 a12 12 0 0 1 24 0 V205" />
+            <path class="draw" pathLength="1" style="--d:2.6s" d="M134 205 H266 M140 199 H260 M146 193 H254" />
+            <path class="draw" pathLength="1" style="--d:2.8s" d="M20 205 V178 M380 205 V178" />
+            <circle class="draw" pathLength="1" style="--d:2.9s" cx="20" cy="164" r="15" />
+            <circle class="draw" pathLength="1" style="--d:2.9s" cx="380" cy="164" r="15" />
+          </g>
+          <g class="windows">
+            <rect x="52"  y="136" width="14" height="18" rx="2" style="--d:3.2s" />
+            <rect x="81"  y="136" width="14" height="18" rx="2" style="--d:3.5s" />
+            <rect x="110" y="136" width="14" height="18" rx="2" style="--d:3.3s" />
+            <rect x="52"  y="168" width="14" height="18" rx="2" style="--d:3.7s" />
+            <rect x="81"  y="168" width="14" height="18" rx="2" style="--d:3.4s" />
+            <rect x="110" y="168" width="14" height="18" rx="2" style="--d:3.8s" />
+            <rect x="276" y="136" width="14" height="18" rx="2" style="--d:3.6s" />
+            <rect x="305" y="136" width="14" height="18" rx="2" style="--d:3.3s" />
+            <rect x="334" y="136" width="14" height="18" rx="2" style="--d:3.9s" />
+            <rect x="276" y="168" width="14" height="18" rx="2" style="--d:3.4s" />
+            <rect x="305" y="168" width="14" height="18" rx="2" style="--d:3.7s" />
+            <rect x="334" y="168" width="14" height="18" rx="2" style="--d:3.5s" />
+          </g>
+        </svg>
+        <h2 class="college-name a fade-up" style="--d:3.2s">Gayatri Vidya Parishad<br /><small>College of Engineering</small></h2>
+        <p class="serif-md a fade-up" style="--d:5.2s">two hearts were walking the very same corridors…</p>
+      </div>
+    </div>
+
+    <!-- Scene 3 : the senior & the junior -->
+    <div class="scene" data-sky="dusk" data-dur="9500">
+      <div class="center">
+        <div class="pair">
+          <svg class="thread" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="draw" pathLength="1" style="--d:4.4s;--len:2.2s" d="M10 30 C 60 -5, 100 65, 150 30 S 240 -5, 290 30" />
+          </svg>
+          <figure class="person a from-left" style="--d:.5s">
+            <span class="avatar"><img src="assets/img/sree.jpg" alt="Sree Vatsava" /></span>
+            <figcaption><b>Sree Vatsava</b><em>the senior</em></figcaption>
+          </figure>
+          <figure class="person a from-right" style="--d:2s">
+            <span class="avatar"><img src="assets/img/gayatri.jpg" alt="Gayatri" /></span>
+            <figcaption><b>Gayatri</b><em>the junior</em></figcaption>
+          </figure>
+        </div>
+        <p class="serif-md a fade-up" style="--d:4.2s">He was her senior, she was his junior…</p>
+        <p class="script-lg a fade-up glow" style="--d:6.2s">and fate had already tied them together.</p>
+      </div>
+    </div>
+
+    <!-- Scene 4 : conversations -->
+    <div class="scene" data-sky="dusk" data-dur="9500">
+      <div class="center">
+        <div class="chat">
+          <span class="mini-avatar left a from-left" style="--d:.2s"><img src="assets/img/sree.jpg" alt="" /></span>
+          <span class="mini-avatar right a from-right" style="--d:.2s"><img src="assets/img/gayatri.jpg" alt="" /></span>
+          <div class="bubbles">
+            <span class="bubble l a pop" style="--d:.9s">Hi 👋</span>
+            <span class="bubble r a pop" style="--d:1.6s">Hello 🙂</span>
+            <span class="bubble l a pop" style="--d:2.3s">Canteen chai? ☕</span>
+            <span class="bubble r a pop" style="--d:3s">Only if you're paying 😄</span>
+            <span class="bubble l a pop" style="--d:3.7s">Deal. Forever? 😉</span>
+            <span class="bubble r a pop heart-b" style="--d:4.4s">❤️</span>
+          </div>
+        </div>
+        <p class="serif-md a fade-up" style="--d:5.2s">A hello became a conversation,</p>
+        <p class="script-lg a fade-up glow" style="--d:6.6s">and conversations became the best part of every day.</p>
+      </div>
+    </div>
+
+    <!-- Scene 5 : October 5th, 5 PM -->
+    <div class="scene" data-sky="sunset" data-dur="9500">
+      <div class="center">
+        <p class="serif-md italic a fade-up" style="--d:.4s">Then came</p>
+        <h2 class="date-big a zoom-in glow" style="--d:1.2s">5<sup>th</sup> October</h2>
+        <div class="clock a pop" style="--d:2.4s" aria-hidden="true">
+          <span class="tick t12"></span><span class="tick t3"></span><span class="tick t6"></span><span class="tick t9"></span>
+          <span class="hand hour"></span><span class="hand minute"></span><span class="pin"></span>
+        </div>
+        <p class="serif-md a fade-up" style="--d:4.4s">around 5 in the evening, the sky turned golden…</p>
+        <p class="script-lg a fade-up glow" style="--d:6.2s">and so did my heart.</p>
+      </div>
+    </div>
+
+    <!-- Scene 6 : the question -->
+    <div class="scene" data-sky="sunset" data-dur="8500">
+      <div class="center">
+        <p class="serif-md a fade-up" style="--d:.4s">With a racing heart, I gathered every bit of courage…</p>
+        <div class="ringbox a pop" style="--d:1.8s" aria-hidden="true">
+          <span class="rb-lid"></span>
+          <span class="rb-base"></span>
+          <span class="ring"><span class="gem"></span></span>
+          <span class="shine"></span>
+        </div>
+        <p class="script-xl a fade-up glow" style="--d:4.4s">Will you be mine, forever?</p>
+      </div>
+    </div>
+
+    <!-- Scene 7 : YES -->
+    <div class="scene" data-sky="sunset" data-dur="8500" data-burst="2600">
+      <div class="center">
+        <p class="serif-lg italic a fade-up" style="--d:.3s">And she said…</p>
+        <h2 class="yes a yes-pop" style="--d:2.4s">YES!</h2>
+        <div class="together a fade-up" style="--d:3.6s">
+          <span class="avatar sm meet-l"><img src="assets/img/sree.jpg" alt="" /></span>
+          <span class="beat">❤</span>
+          <span class="avatar sm meet-r"><img src="assets/img/gayatri.jpg" alt="" /></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scene 8 : forever began -->
+    <div class="scene" data-sky="night" data-dur="9500" data-burst="600">
+      <div class="center">
+        <p class="serif-lg a fade-up" style="--d:.4s">And that's how our forever began.</p>
+        <h2 class="names a zoom-in glow" style="--d:1.8s"><span class="nw">Gayatri <span class="amp">❤</span></span> <span class="nw">Sree Vatsava</span></h2>
+        <p class="since a fade-up" style="--d:3.4s">05 · 10 · 2024</p>
+        <p class="serif-md italic a fade-up" style="--d:5s">Come, let's travel through our memories…</p>
+      </div>
+    </div>
+
+    <button id="skipBtn" class="skip">Skip story ›</button>
+  </section>
+
+  <!-- ===== 3. The journey ===== -->
+  <section id="journey" class="screen">
+    <header class="j-head">
+      <h1 class="j-title">Our Journey</h1>
+      <p class="j-names">Gayatri <span>❤</span> Sree Vatsava</p>
+      <p class="j-counter" id="counter">Together for …</p>
+    </header>
+
+    <div class="stage" id="stage"></div>
+
+    <div class="board" id="board">
+      <div class="track" id="track">
+        <span class="traveler" id="traveler">❤</span>
+      </div>
+    </div>
+
+    <nav class="controls">
+      <button id="prevBtn" aria-label="Previous memory" title="Previous">
+        <svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" /></svg>
+      </button>
+      <button id="playBtn" aria-label="Pause / play" title="Pause / play">
+        <svg class="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" /></svg>
+        <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg>
+      </button>
+      <button id="nextBtn" aria-label="Next memory" title="Next">
+        <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg>
+      </button>
+      <button id="letterBtn" class="pill" aria-label="Open my letter">💌 <span>A letter for you</span></button>
+      <button id="replayBtn" aria-label="Replay our story" title="Replay our story">
+        <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4" /></svg>
+      </button>
+    </nav>
+  </section>
+
+  <!-- ===== The letter ===== -->
+  <div id="letter" class="letter-wrap" aria-hidden="true">
+    <article class="letter">
+      <button class="close" id="closeLetter" aria-label="Close">×</button>
+      <p class="l-to">My dearest Gayatri,</p>
+      <p>From the corridors of GVP to every single day since that golden evening of 5th October — you have been my favourite chapter.</p>
+      <p>You are my calm and my chaos, my best friend, my safest place and my home. Thank you for saying yes — to me, to us, to forever.</p>
+      <p>I promise to hold your hand through every sunrise and every storm, to make you laugh when you're tired, to choose you every day, and to love you a little more with every heartbeat.</p>
+      <p>This is only the beginning of our story, and I can't wait to write every page of it with you — my future wife.</p>
+      <p class="l-sign">Forever yours,<br /><span>Sree Vatsava</span></p>
+    </article>
+  </div>
+
+  <script src="media.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
